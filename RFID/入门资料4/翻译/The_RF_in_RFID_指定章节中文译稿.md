@@ -201,7 +201,9 @@ RFID 使用从约 100 kHz 到超过 5 GHz、相差 20 000 倍以上的频率。
 
 电磁波在真空中以光速、在空气中几乎同样快传播，$c=300\,000\ \mathrm{km/s}$。波长是相邻波峰或波谷间距离，故
 
-$$\lambda=\frac{c}{f}\tag{2.1}$$
+$$
+\lambda=\frac{c}{f}\tag{2.1}
+$$
 
 例如 300 kHz 波长为 1 km。常用 RFID 波长约从 2000 m 到 12 cm；天线却始终近似“人类尺度”，最大直径约 1 m，最小 1～4 cm。因此也可按波长是否与天线相当、或远大于天线分类。
 
@@ -241,7 +243,9 @@ $$\lambda=\frac{c}{f}\tag{2.1}$$
 
 频率改变也改变读写器场与常见材料（尤其金属和水，人体、植物、动物主要由水构成）的相互作用。电磁波进入导体的程度称**趋肤深度** $\delta$，由频率 $f$、磁导率 $\mu$（非磁性材料 $\mu=\mu_0$）和电导率 $\sigma$ 决定：
 
-$$\delta=\sqrt{\frac{1}{\pi\mu_0\sigma f}}\tag{2.2}$$
+$$
+\delta=\sqrt{\frac{1}{\pi\mu_0\sigma f}}\tag{2.2}
+$$
 
 |材料|125 kHz|13.56 MHz|900 MHz|2.4 GHz|
 |---|---:|---:|---:|---:|
@@ -415,19 +419,27 @@ $$\delta=\sqrt{\frac{1}{\pi\mu_0\sigma f}}\tag{2.2}$$
 
 无线系统关注随时间变化的周期电流、电压，因为恒定电压/电流不会辐射。常把信号电压写为幅度 $v_0$ 乘以周期函数：
 
-$$V(t)=v_0\cos(\omega t)\tag{3.1}$$
+$$
+V(t)=v_0\cos(\omega t)\tag{3.1}
+$$
 
 周期电流也类似。瞬时耗散功率等于负载电压乘电流；对电阻负载的直流，有
 
-$$P=I\cdot V=\left(\frac VR\right)V=\frac{V^2}{R}.\tag{3.2}$$
+$$
+P=I\cdot V=\left(\frac{V}{R}\right)V=\frac{V^2}{R}.\tag{3.2}
+$$
 
 周期信号的平均功率是一个周期内功率平均；由于 $\cos^2$ 的平均值为 $1/2$：
 
-$$P_{av}=\frac{v_0^2}{2R}.\tag{3.3}$$
+$$
+P_{av}=\frac{v_0^2}{2R}.\tag{3.3}
+$$
 
 有时引入有效值（RMS）电压以消去 $1/2$：
 
-$$v_{rms}=\frac{v_0}{\sqrt2}\quad\Rightarrow\quad P_{av}=\frac{v_{rms}^2}{R}.\tag{3.4}$$
+$$
+v_{rms}=\frac{v_0}{\sqrt{2}}\quad\Rightarrow\quad P_{av}=\frac{v_{rms}^2}{R}.\tag{3.4}
+$$
 
 必须分清所用电压定义，否则会出现错误的 2 倍因子。本书始终用峰值电压和电流，因此平均功率显式保留 $1/2$。给定频率正弦信号的功率可画成**功率谱**。
 
@@ -437,16 +449,22 @@ $$v_{rms}=\frac{v_0}{\sqrt2}\quad\Rightarrow\quad P_{av}=\frac{v_{rms}^2}{R}.\ta
 
 无线电功率范围可极大：典型 50 Ω 负载可从数十 W 到 $10^{-15}$ W。电压、电流、增益、损耗亦然，因此使用对数。以 10 为底的对数满足 $10^{\log(x)}=x$；如 $\log10=1$、$\log1000=3$、$\log0.001=-3$。通信工程惯用**分贝**（dB）：两个功率之比为
 
-$$G_{dB}=10\log\frac{P_2}{P_1}.\tag{3.6}$$
+$$
+G_{dB}=10\log\frac{P_2}{P_1}.\tag{3.6}
+$$
 
 功率与电压平方成正比，故
 
-$$G_{dB}=20\log\frac{V_2}{V_1},\qquad
-G_{dB}=10\log\frac{P_2}{P_1}=20\log\frac{V_2}{V_1}=20\log\frac{I_2}{I_1}.\tag{3.7--3.8}$$
+$$
+G_{dB}=20\log\frac{V_2}{V_1},\qquad
+G_{dB}=10\log\frac{P_2}{P_1}=20\log\frac{V_2}{V_1}=20\log\frac{I_2}{I_1}.\tag{3.7--3.8}
+$$
 
 绝对功率需参考级。微波工程最常用 1 mW，故相对它的功率称 dBm：
 
-$$\mathrm{dBm}=10\log\left(\frac P{1\ \mathrm{mW}}\right).\tag{3.9}$$
+$$
+\mathrm{dBm}=10\log\left(\frac{P}{1\ \mathrm{mW}}\right).\tag{3.9}
+$$
 
 |功率增益|dB|功率|dBm|50 Ω 负载峰值电压|
 |---:|---:|---:|---:|---:|
@@ -463,11 +481,15 @@ $$\mathrm{dBm}=10\log\left(\frac P{1\ \mathrm{mW}}\right).\tag{3.9}$$
 
 一个无限持续、幅度、频率、相位都不变的连续波（CW）只携带“它存在”的信息。要传数据，信号必须变化，通常是在周期信号上施加较慢的**调制**：
 
-$$V(t)=\underbrace{m(t)}_{\text{缓慢变化的调制}}\cdot\underbrace{\cos(\omega_ct)}_{\text{载波频率}}.\tag{3.10}$$
+$$
+V(t)=\underbrace{m(t)}_{\text{缓慢变化的调制}}\cdot\underbrace{\cos(\omega_ct)}_{\text{载波频率}}.\tag{3.10}
+$$
 
 $m(t)$ 含**基带**信息，高频余弦为**载波**。若 $m(t)=\cos\omega_mt$ 且 $\omega_m\ll\omega_c$，则
 
-$$\cos(\omega_mt)\cos(\omega_ct)=\frac12\{\cos[(\omega_c+\omega_m)t]+\cos[(\omega_c-\omega_m)t]\}.\tag{3.11}$$
+$$
+\cos(\omega_mt)\cos(\omega_ct)=\frac{1}{2}\{\cos[(\omega_c+\omega_m)t]+\cos[(\omega_c-\omega_m)t]\}.\tag{3.11}
+$$
 
 即调制把载波分成上、下两个**边带**，各距载波调制频率，表明调制使频谱变宽。
 
@@ -513,11 +535,15 @@ PIE 解决供电却恶化频谱问题。无线电介质为多用户共享，即*
 
 理想的、时长 $\tau$ 的突变脉冲（OOK 的 1）频谱为
 
-$$\tilde f(\omega)=\sqrt{\frac2\pi}\frac{\sin(\omega\tau/2)}{\omega},\tag{3.12}$$
+$$
+\tilde f(\omega)=\sqrt{\frac{2}{\pi}}\frac{\sin(\omega\tau/2)}{\omega},\tag{3.12}
+$$
 
 且
 
-$$\tilde f(0)=\sqrt{\frac2\pi}\frac\tau2,\quad \tilde f(\omega_n)=0\ \text{当}\ \omega_n=\frac{2n\pi}{\tau}\,[f_n=n/\tau],\ n\ne0.\tag{3.13}$$
+$$
+\tilde f(0)=\sqrt{\frac{2}{\pi}}\frac{\tau}{2},\quad \tilde f(\omega_n)=0\ \text{当}\ \omega_n=\frac{2n\pi}{\tau}\,[f_n=n/\tau],\ n\ne0.\tag{3.13}
+$$
 
 首个零点距载波 $1/\tau$。二进制脉冲串是这类脉冲之和，仍在同一偏移有零点；首零点确定主瓣宽度，绝大部分功率在 $f_c-1/(2\tau)$ 至 $f_c+1/(2\tau)$。因此 OOK 的合理最窄信道约为数据率倒数的两倍，100 kbps 约需 200 kHz。PIE 的最短脉冲（0 的高电平）约仅同数据率 OOK 脉冲的三分之一，约需三倍频谱；要把主瓣装入 500 kHz，数据率只能约 85 kbps，这正接近美国无滤波 PIE 型读写器速率上限。
 
@@ -595,7 +621,9 @@ $$\tilde f(0)=\sqrt{\frac2\pi}\frac\tau2,\quad \tilde f(\omega_n)=0\ \text{当}\
 
 天线捕获功率由其**有效孔径** $A_e$ 决定；对增益 $G$ 的天线，$A_e=G\lambda^2/(4\pi)$。结合得到 Friis 传输公式：
 
-$$P_r=P_tG_tG_r\left(\frac{\lambda}{4\pi r}\right)^2.\tag{3.14}$$
+$$
+P_r=P_tG_tG_r\left(\frac{\lambda}{4\pi r}\right)^2.\tag{3.14}
+$$
 
 即自由空间单程接收功率随 $r^{-2}$ 下降。其 dB 形式可把发射功率、两天线增益和路径损耗相加；损耗是 $20\log(4\pi r/\lambda)$。实际近场、反射、极化失配会使简单公式失准，尤其距离小于一波长时不能直接缩放。
 

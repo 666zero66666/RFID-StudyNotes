@@ -46,46 +46,46 @@ tags:
 
 正弦电压（此处 $v_0$ 是峰值）：
 
-\[
+$$
 V(t)=v_0\cos(\omega t)\tag{3.1}
-\]
+$$
 
 电阻负载的瞬时功率：
 
-\[
+$$
 P=I\cdot V=\left(\frac{V}{R}\right)V=\frac{V^2}{R}\tag{3.2}
-\]
+$$
 
 一个周期的平均功率：
 
-\[
+$$
 P_{av}=\frac{v_0^2}{2R}\tag{3.3}
-\]
+$$
 
 有效值（RMS）写法：
 
-\[
-v_{rms}=\frac{v_0}{\sqrt2}\quad\Rightarrow\quad P_{av}=\frac{v_{rms}^2}{R}\tag{3.4}
-\]
+$$
+v_{rms}=\frac{v_0}{\sqrt{2}}\quad\Rightarrow\quad P_{av}=\frac{v_{rms}^2}{R}\tag{3.4}
+$$
 
 > 易错点：峰值与 RMS 混用会产生 2 倍功率错误；先明确电压定义再代入。
 
 功率比与电压/电流比的分贝表示：
 
-\[
+$$
 G_{dB}=10\log\frac{P_2}{P_1}\tag{3.6}
-\]
+$$
 
-\[
+$$
 G_{dB}=20\log\frac{V_2}{V_1},\qquad
 10\log\frac{P_2}{P_1}=20\log\frac{V_2}{V_1}=20\log\frac{I_2}{I_1}\tag{3.7--3.8}
-\]
+$$
 
 相对于 $1\ \mathrm{mW}$ 的绝对功率：
 
-\[
+$$
 \mathrm{dBm}=10\log\left(\frac{P}{1\ \mathrm{mW}}\right)\tag{3.9}
-\]
+$$
 
 速算：$1\ \mathrm W=30\ \mathrm{dBm}$，$10\ \mathrm W=40\ \mathrm{dBm}$，功率翻倍约 $+3\ \mathrm{dB}$，减半约 $-3\ \mathrm{dB}$。dB 链路预算中可直接相加，但只能相加对数形式的增益/损耗。
 
@@ -93,15 +93,15 @@ G_{dB}=20\log\frac{V_2}{V_1},\qquad
 
 把基带 $m(t)$ 乘在载波上：
 
-\[
+$$
 V(t)=\underbrace{m(t)}_{\text{缓慢变化的调制}}\cdot\underbrace{\cos(\omega_ct)}_{\text{载波}}\tag{3.10}
-\]
+$$
 
 若基带为单音 $\cos\omega_mt$，则会产生上下边带：
 
-\[
-\cos(\omega_mt)\cos(\omega_ct)=\frac12\{\cos[(\omega_c+\omega_m)t]+\cos[(\omega_c-\omega_m)t]\}\tag{3.11}
-\]
+$$
+\cos(\omega_mt)\cos(\omega_ct)=\frac{1}{2}\{\cos[(\omega_c+\omega_m)t]+\cos[(\omega_c-\omega_m)t]\}\tag{3.11}
+$$
 
 ### OOK 与 PIE
 
@@ -111,14 +111,14 @@ V(t)=\underbrace{m(t)}_{\text{缓慢变化的调制}}\cdot\underbrace{\cos(\omeg
 
 理想矩形脉冲（宽度 $\tau$）的频谱：
 
-\[
-\tilde f(\omega)=\sqrt{\frac2\pi}\frac{\sin(\omega\tau/2)}{\omega}\tag{3.12}
-\]
+$$
+\tilde f(\omega)=\sqrt{\frac{2}{\pi}}\frac{\sin(\omega\tau/2)}{\omega}\tag{3.12}
+$$
 
-\[
-\tilde f(0)=\sqrt{\frac2\pi}\frac\tau2,\quad
+$$
+\tilde f(0)=\sqrt{\frac{2}{\pi}}\frac{\tau}{2},\quad
 \tilde f(\omega_n)=0\ \text{当}\ \omega_n=\frac{2n\pi}{\tau}\ [f_n=n/\tau],\ n\ne0\tag{3.13}
-\]
+$$
 
 第一个零点距离载波为 $1/\tau$。结论是：符号越短/边沿越陡，旁瓣越宽、干扰越大。OOK 约需数据率两倍的最窄信道；同速率 PIE 约需三倍频谱。平滑边沿能收窄频谱，却降低判决调制深度并提高时钟采样要求。
 
@@ -139,9 +139,9 @@ V(t)=\underbrace{m(t)}_{\text{缓慢变化的调制}}\cdot\underbrace{\cos(\omeg
 
 有效孔径：$A_e=G\lambda^2/(4\pi)$。自由空间 Friis 公式：
 
-\[
+$$
 P_r=P_tG_tG_r\left(\frac{\lambda}{4\pi r}\right)^2\tag{3.14}
-\]
+$$
 
 其中 $P_t,P_r$ 为收发功率，$G_t,G_r$ 为天线增益，$r$ 为距离。单程自由空间路径损耗为 $20\log(4\pi r/\lambda)$ dB，接收功率按 $r^{-2}$ 衰减。
 
