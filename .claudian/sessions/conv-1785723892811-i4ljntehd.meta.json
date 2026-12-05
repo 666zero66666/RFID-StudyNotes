@@ -1,0 +1,25 @@
+{
+  "id": "conv-1785723892811-i4ljntehd",
+  "providerId": "codex",
+  "title": "排查 Git commit 失败原因",
+  "titleGenerationStatus": "success",
+  "createdAt": 1785723892811,
+  "updatedAt": 1785724988073,
+  "lastResponseAt": 1785724988073,
+  "sessionId": "019fc570-38fe-73f1-8c79-386018770bc8",
+  "providerState": {
+    "threadId": "019fc570-38fe-73f1-8c79-386018770bc8",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/08/03/rollout-2026-08-03T10-24-54-019fc570-38fe-73f1-8c79-386018770bc8.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 36392,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 35200,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 36392,
+    "percentage": 14,
+    "model": "gpt-5.5"
+  }
+}

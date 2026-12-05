@@ -1,0 +1,222 @@
+[
+  {
+    "cat": "B",
+    "slug": "Yu-2020-Missing Tag Identification COTS",
+    "title": "Missing Tag Identification in COTS RFID Systems: Bridging the Gap between Theory and Practice",
+    "year": "2020",
+    "venue": "IEEE Transactions on Mobile Computing",
+    "url": "https://www2.cs.sfu.ca/~jcliu/Papers/MissingTagIdentification.pdf",
+    "source": "https://doi.org/10.1109/TMC.2018.2889068",
+    "topic": "商用 Gen2 缺失标签识别",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Li-2010-Identifying Missing Tags",
+    "title": "Identifying the Missing Tags in a Large RFID System",
+    "year": "2010",
+    "venue": "ACM MobiHoc",
+    "url": "https://www.cise.ufl.edu/~sgchen/Publications/LCL10.pdf",
+    "source": "https://www.cise.ufl.edu/~sgchen/Publications/LCL10.pdf",
+    "topic": "大规模缺失标签识别",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Zhang-2020-Missing Tags Unknown Tags",
+    "title": "Missing-Tag Detection With Unknown Tags",
+    "year": "2020",
+    "venue": "IEEE ACM Transactions on Networking",
+    "url": "https://par.nsf.gov/servlets/purl/10177925",
+    "source": "https://scholars.cityu.edu.hk/en/publications/missing-tag-detection-with-unknown-tags/",
+    "topic": "未知标签干扰下的缺失检测",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Wang-2023-Anti Collision Review",
+    "title": "A Review of Tags Anti-Collision Identification Methods Used in RFID Technology",
+    "year": "2023",
+    "venue": "Electronics",
+    "url": "https://www.mdpi.com/2079-9292/12/17/3644/pdf",
+    "source": "https://doi.org/10.3390/electronics12173644",
+    "topic": "防碰撞综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "B",
+    "slug": "Benedetti-2022-Robust RFID Identification",
+    "title": "Robust RFID Tag Identification",
+    "year": "2022",
+    "venue": "Sensors",
+    "url": "https://www.mdpi.com/1424-8220/22/21/8406/pdf?version=1667309606",
+    "source": "https://doi.org/10.3390/s22218406",
+    "topic": "噪声下标签识别与碰撞恢复",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "B",
+    "slug": "Fan-2023-Early Breaking Missing Tags",
+    "title": "An Efficient Early-breaking-estimation and Tree-splitting Missing RFID Tag Identification Protocol",
+    "year": "2023",
+    "venue": "Sensors",
+    "url": "https://arxiv.org/pdf/2308.09484",
+    "source": "https://doi.org/10.3390/s23239318",
+    "topic": "未知标签与缺失识别；预印本版本",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Zainudin-2018-Missing Tags Review",
+    "title": "A Review on Missing Tags Detection Approaches in RFID System",
+    "year": "2018",
+    "venue": "IJASEIT",
+    "url": "https://ijaseit.insightsociety.org/index.php/ijaseit/article/download/5184/pdf_976",
+    "source": "https://ijaseit.insightsociety.org/index.php/ijaseit/article/view/5184",
+    "topic": "缺失检测综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "B",
+    "slug": "Azambuja-2008-Standard Anti Collision",
+    "title": "Survey of Standardized ISO 18000-6 RFID Anti-Collision Protocols",
+    "year": "2008",
+    "venue": "SENSORCOMM",
+    "url": "https://repositorio.pucrs.br/dspace/bitstream/10923/23415/2/Survey_of_Standardized_ISO_180006_RFID_Anticollision_Protocols.pdf",
+    "source": "https://repositorio.pucrs.br/dspace/bitstream/10923/23415/2/Survey_of_Standardized_ISO_180006_RFID_Anticollision_Protocols.pdf",
+    "topic": "标准防碰撞方法",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "C",
+    "slug": "Shangguan-2015-STPP",
+    "title": "Relative Localization of RFID Tags using Spatial-Temporal Phase Profiling",
+    "year": "2015",
+    "venue": "NSDI",
+    "url": "https://www.usenix.org/system/files/conference/nsdi15/nsdi15-paper-shangguan.pdf",
+    "source": "https://www.usenix.org/conference/nsdi15/technical-sessions/presentation/shangguan",
+    "topic": "相位序列与相对排序",
+    "status": "成功"
+  },
+  {
+    "cat": "C",
+    "slug": "Yang-2014-Tagoram",
+    "title": "Tagoram: Real-Time Tracking of Mobile RFID Tags to High Precision Using COTS Devices",
+    "year": "2014",
+    "venue": "MobiCom",
+    "url": "https://www.wands.sg/publications/full_list/papers/MobiCom_14_1.pdf",
+    "source": "https://doi.org/10.1145/2639108.2639111",
+    "topic": "商用设备移动标签跟踪",
+    "status": "失败: 响应不是 PDF"
+  },
+  {
+    "cat": "C",
+    "slug": "Liang-2023-RF Chord",
+    "title": "RF-Chord: Towards Deployable RFID Localization System for Logistic Networks",
+    "year": "2023",
+    "venue": "NSDI",
+    "url": "https://www.usenix.org/system/files/nsdi23-liang-bo.pdf",
+    "source": "https://www.usenix.org/conference/nsdi23",
+    "topic": "物流场景宽带定位",
+    "status": "成功"
+  },
+  {
+    "cat": "C",
+    "slug": "Souryal-2011-RFID Localization Review",
+    "title": "RFID-based Localization and Tracking Technologies",
+    "year": "2011",
+    "venue": "IEEE Wireless Communications",
+    "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=905571",
+    "source": "https://www.nist.gov/publications/rfid-based-localization-and-tracking-technologies",
+    "topic": "定位与跟踪综述",
+    "status": "成功"
+  },
+  {
+    "cat": "E",
+    "slug": "Liu-2026-RSSI Compression",
+    "title": "Decoding RSSI Compression in RFID: Dynamic RCS Modeling and Tag-Intrinsic Power Metrics for Reliable Backscatter Networks",
+    "year": "2026",
+    "venue": "NSDI",
+    "url": "https://www.usenix.org/system/files/conference/nsdi26/nsdi26spring_liu-jia_prepub.pdf",
+    "source": "https://www.usenix.org/conference/nsdi26/presentation/liu-jia",
+    "topic": "RSSI 压缩与动态 RCS",
+    "status": "成功"
+  },
+  {
+    "cat": "E",
+    "slug": "Alotaibi-2022-MIMO RFID Survey",
+    "title": "MIMO Radio Frequency Identification: A Brief Survey",
+    "year": "2022",
+    "venue": "Sensors",
+    "url": "https://www.mdpi.com/1424-8220/22/11/4115/pdf",
+    "source": "https://doi.org/10.3390/s22114115",
+    "topic": "多天线 RFID 综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "G",
+    "slug": "Liu-2013-Ambient Backscatter",
+    "title": "Ambient Backscatter: Wireless Communication Out of Thin Air",
+    "year": "2013",
+    "venue": "SIGCOMM",
+    "url": "https://abc.cs.washington.edu/files/comm153-liu.pdf",
+    "source": "https://abc.cs.washington.edu/",
+    "topic": "环境反向散射基础",
+    "status": "成功"
+  },
+  {
+    "cat": "G",
+    "slug": "Talla-2017-Battery Free Cellphone",
+    "title": "Battery-Free Cellphone",
+    "year": "2017",
+    "venue": "IMWUT",
+    "url": "https://batteryfreephone.cs.washington.edu/files/bfreephone.pdf",
+    "source": "https://batteryfreephone.cs.washington.edu/",
+    "topic": "无电池通信系统；扩展方向",
+    "status": "失败: curl: (22) The requested URL returned error: 404"
+  },
+  {
+    "cat": "F",
+    "slug": "Anon-2024-Commercial Tags Security",
+    "title": "Reverse Engineering and Security Evaluation of Commercial Tags for RFID-Based IoT Applications",
+    "year": "2024",
+    "venue": "预印本",
+    "url": "https://arxiv.org/pdf/2402.03591",
+    "source": "https://arxiv.org/abs/2402.03591",
+    "topic": "商用标签安全评估；预印本",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Anon-2025-Revisiting Missing Tags",
+    "title": "Revisiting RFID Missing Tag Identification",
+    "year": "2025",
+    "venue": "预印本",
+    "url": "https://arxiv.org/pdf/2510.18285",
+    "source": "https://arxiv.org/abs/2510.18285",
+    "topic": "缺失标签识别；预印本",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Anon-2026-Collision Recovery",
+    "title": "Multi-Tag Collision Recovery in UHF-RFID Using Self-Attention Decoding",
+    "year": "2026",
+    "venue": "预印本",
+    "url": "https://arxiv.org/pdf/2608.17216",
+    "source": "https://arxiv.org/abs/2608.17216",
+    "topic": "机器学习与碰撞恢复；预印本",
+    "status": "成功"
+  },
+  {
+    "cat": "B",
+    "slug": "Anon-2022-ML Collision Recovery",
+    "title": "ML-Aided Collision Recovery for UHF-RFID Systems",
+    "year": "2022",
+    "venue": "预印本",
+    "url": "https://arxiv.org/pdf/2202.11257",
+    "source": "https://arxiv.org/abs/2202.11257",
+    "topic": "机器学习辅助碰撞恢复；预印本",
+    "status": "成功"
+  }
+]

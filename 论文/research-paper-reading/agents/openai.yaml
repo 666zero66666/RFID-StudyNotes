@@ -1,0 +1,13 @@
+interface:
+  display_name: Research Paper Reading
+  short_description: 用中文泛读、精读、讲解指定章节或对比计算机、RFID、无线感知与物联网论文
+  default_prompt: 用 $research-paper-reading 精读我上传的论文，并为关键结论标注原文位置。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

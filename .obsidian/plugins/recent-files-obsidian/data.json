@@ -1,0 +1,208 @@
+{
+  "recentFiles": [
+    {
+      "basename": "02 RFID前沿方向与选题",
+      "path": "论文/00 RFID文献分类与目录/02 RFID前沿方向与选题.md"
+    },
+    {
+      "basename": "01 RFID研究脉络与已取得成果",
+      "path": "论文/00 RFID文献分类与目录/01 RFID研究脉络与已取得成果.md"
+    },
+    {
+      "basename": "00 文献总目录",
+      "path": "论文/00 RFID文献分类与目录/00 文献总目录.md"
+    },
+    {
+      "basename": "04 文献管理与检索流程",
+      "path": "论文/00 RFID文献分类与目录/04 文献管理与检索流程.md"
+    },
+    {
+      "basename": "03 核心文献清单",
+      "path": "论文/00 RFID文献分类与目录/03 核心文献清单.md"
+    },
+    {
+      "basename": "10 第10章 通信系统性能评估",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/10 第10章 通信系统性能评估.md"
+    },
+    {
+      "basename": "09 第9章 复用和多址技术",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/09 第9章 复用和多址技术.md"
+    },
+    {
+      "basename": "08 第8章 天线技术",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/08 第8章 天线技术.md"
+    },
+    {
+      "basename": "07 第7章 频带信号的发送和接收",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/07 第7章 频带信号的发送和接收.md"
+    },
+    {
+      "basename": "06 第6章 基带信号的发送和接收",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/06 第6章 基带信号的发送和接收.md"
+    },
+    {
+      "basename": "05 第5章 信道编码与交织",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/05 第5章 信道编码与交织.md"
+    },
+    {
+      "basename": "04 第4章 信源编码",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/04 第4章 信源编码.md"
+    },
+    {
+      "basename": "03 第3章 信道",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/03 第3章 信道.md"
+    },
+    {
+      "basename": "02 第2章 信号与频谱",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/02 第2章 信号与频谱.md"
+    },
+    {
+      "basename": "01 第1章 通信原理概述",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/01 第1章 通信原理概述.md"
+    },
+    {
+      "basename": "00 索引",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记/00 索引.md"
+    },
+    {
+      "basename": "08_UHF_RFID协议",
+      "path": "RFID/入门资料4/学习笔记/08_UHF_RFID协议.md"
+    },
+    {
+      "basename": "附录3-4_电路阻抗反射与匹配详解",
+      "path": "RFID/入门资料4/学习笔记/附录3-4_电路阻抗反射与匹配详解.md"
+    },
+    {
+      "basename": "appendices_1-4",
+      "path": "RFID/入门资料4/翻译/appendices_1-4.md"
+    },
+    {
+      "basename": "ch1-3",
+      "path": "RFID/入门资料4/翻译/ch1-3.md"
+    },
+    {
+      "basename": "ch8",
+      "path": "RFID/入门资料4/翻译/ch8.md"
+    },
+    {
+      "basename": "附录4_反射与匹配",
+      "path": "RFID/入门资料4/学习笔记/附录4_反射与匹配.md"
+    },
+    {
+      "basename": "03_UHF_RFID的无线电基础",
+      "path": "RFID/入门资料4/学习笔记/03_UHF_RFID的无线电基础.md"
+    },
+    {
+      "basename": "附录3_电阻_阻抗和开关",
+      "path": "RFID/入门资料4/学习笔记/附录3_电阻_阻抗和开关.md"
+    },
+    {
+      "basename": "附录2_谐波函数",
+      "path": "RFID/入门资料4/学习笔记/附录2_谐波函数.md"
+    },
+    {
+      "basename": "附录1_无线电法规",
+      "path": "RFID/入门资料4/学习笔记/附录1_无线电法规.md"
+    },
+    {
+      "basename": "The_RF_in_RFID_指定章节中文译稿",
+      "path": "RFID/入门资料4/翻译/The_RF_in_RFID_指定章节中文译稿.md"
+    },
+    {
+      "basename": "The_RF_in_RFID_指定章节中文译稿",
+      "path": "RFID/入门资料4/翻译/The_RF_in_RFID_指定章节中文译稿.pdf"
+    },
+    {
+      "basename": "01_导言",
+      "path": "RFID/入门资料4/学习笔记/01_导言.md"
+    },
+    {
+      "basename": "02_RFID的历史与实践",
+      "path": "RFID/入门资料4/学习笔记/02_RFID的历史与实践.md"
+    },
+    {
+      "basename": "README",
+      "path": "RFID/入门资料4/学习笔记/README.md"
+    },
+    {
+      "basename": "截屏2026-07-18 10.12.27",
+      "path": "RFID/入门资料3/Photo/截屏2026-07-18 10.12.27.png"
+    },
+    {
+      "basename": "深入浅出通信原理-阅读笔记",
+      "path": "RFID/入门资料3/深入浅出通信原理-阅读笔记.md"
+    },
+    {
+      "basename": "RFID入门资料3-深入浅出通信原理-陈爱军",
+      "path": "RFID/入门资料3/RFID入门资料3-深入浅出通信原理-陈爱军.pdf"
+    },
+    {
+      "basename": "Liu 等 - 2015 - Fast RFID grouping protocols",
+      "path": "RFID/入门资料2/Liu 等 - 2015 - Fast RFID grouping protocols.pdf"
+    },
+    {
+      "basename": "C1G2读书笔记",
+      "path": "RFID/入门资料2/C1G2读书笔记.md"
+    },
+    {
+      "basename": "Time-efficient Range Detection in Commodity RFID Systems",
+      "path": "RFID/入门资料2/论文阅读笔记/Time-efficient Range Detection in Commodity RFID Systems.md"
+    },
+    {
+      "basename": "Fast RFID Grouping Protocols",
+      "path": "RFID/入门资料2/论文阅读笔记/Fast RFID Grouping Protocols.md"
+    },
+    {
+      "basename": "C1G2_2015中文学习内容",
+      "path": "RFID/入门资料2/翻译/C1G2_2015中文学习内容.md"
+    },
+    {
+      "basename": "C1G2_2015",
+      "path": "RFID/入门资料2/C1G2_2015.pdf"
+    },
+    {
+      "basename": "Liu 等 - Time-efﬁcient Range Detection in Commodity RFID Systems",
+      "path": "RFID/入门资料2/Liu 等 - Time-efﬁcient Range Detection in Commodity RFID Systems.pdf"
+    },
+    {
+      "basename": "全文翻译 - Fast RFID Grouping Protocols",
+      "path": "RFID/入门资料2/翻译/全文翻译 - Fast RFID Grouping Protocols.md"
+    },
+    {
+      "basename": "全文翻译 - Time-efficient Range Detection in Commodity RFID Systems",
+      "path": "RFID/入门资料2/翻译/全文翻译 - Time-efficient Range Detection in Commodity RFID Systems.md"
+    },
+    {
+      "basename": "C1G2_2015_图表页码索引",
+      "path": "RFID/入门资料2/翻译/C1G2_2015_图表页码索引.md"
+    },
+    {
+      "basename": "C1G2_2015_全文翻译",
+      "path": "RFID/入门资料2/翻译/C1G2_2015_全文翻译.md"
+    },
+    {
+      "basename": "每日单词背诵",
+      "path": "模板/每日单词背诵.md"
+    },
+    {
+      "basename": "C1G2_2015_全文翻译",
+      "path": "RFID/入门资料2/翻译/C1G2_2015_全文翻译.pdf"
+    },
+    {
+      "basename": "模板说明",
+      "path": "模板/模板说明.md"
+    },
+    {
+      "basename": "实验记录",
+      "path": "模板/实验记录.md"
+    },
+    {
+      "basename": "问题追踪",
+      "path": "模板/问题追踪.md"
+    }
+  ],
+  "omittedPaths": [],
+  "omittedTags": [],
+  "updateOn": "file-open",
+  "omitBookmarks": false
+}

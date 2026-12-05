@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783929390020-tju0x8g96",
+  "providerId": "codex",
+  "title": "结合pdf，生成第八章笔记",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783929390021,
+  "updatedAt": 1784127088914,
+  "lastResponseAt": 1783934335306,
+  "sessionId": "019f5a7a-4ce5-7d00-9b29-ac57f0484614",
+  "providerState": {
+    "threadId": "019f5a7a-4ce5-7d00-9b29-ac57f0484614",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/13/rollout-2026-07-13T15-56-32-019f5a7a-4ce5-7d00-9b29-ac57f0484614.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 61755,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 60288,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 61755,
+    "percentage": 24,
+    "model": "gpt-5.5"
+  }
+}

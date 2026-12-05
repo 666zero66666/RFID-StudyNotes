@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783586674517-199j3hwcy",
+  "providerId": "codex",
+  "title": "第5章 信道编码与交织完成对应的笔记",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783586674518,
+  "updatedAt": 1783929366468,
+  "lastResponseAt": 1783822215243,
+  "sessionId": "019f460c-ed63-7300-b330-9f63d359f613",
+  "providerState": {
+    "threadId": "019f460c-ed63-7300-b330-9f63d359f613",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/09/rollout-2026-07-09T16-44-40-019f460c-ed63-7300-b330-9f63d359f613.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 76664,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 76160,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 76664,
+    "percentage": 30,
+    "model": "gpt-5.5"
+  }
+}

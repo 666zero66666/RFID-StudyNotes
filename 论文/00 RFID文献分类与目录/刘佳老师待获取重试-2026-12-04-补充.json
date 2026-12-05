@@ -1,0 +1,29 @@
+[
+  {
+    "item": [
+      "E",
+      "刘佳-2026-01",
+      "Hu-2026-VanTag",
+      "https://dl.acm.org/doi/pdf/10.1145/3832023?download=true"
+    ],
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "item": [
+      "B",
+      "刘佳-2017-35",
+      "Chen-2017-DBF Anomaly Detection",
+      "https://ira.lib.polyu.edu.hk/bitstream/10397/105646/1/Zheng_Dbf_General_Framework.pdf"
+    ],
+    "status": "失败: curl: (28) SSL connection timeout"
+  },
+  {
+    "item": [
+      "B",
+      "刘佳-2017-40",
+      "Zhu-2017-Physical Layer Unknown Tags",
+      "https://ira.lib.polyu.edu.hk/bitstream/10397/105689/1/Xiao_Efficient_Physical-Layer_Unknown.pdf"
+    ],
+    "status": "失败: curl: (28) SSL connection timeout"
+  }
+]

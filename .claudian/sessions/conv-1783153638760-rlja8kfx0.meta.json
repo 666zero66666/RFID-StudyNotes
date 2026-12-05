@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783153638760-rlja8kfx0",
+  "providerId": "codex",
+  "title": "新建一个md文件，链接到全文翻译",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783153638762,
+  "updatedAt": 1783248663544,
+  "lastResponseAt": 1783244973898,
+  "sessionId": "019f2c3d-4f5a-7e82-9a87-a4a73cca2375",
+  "providerState": {
+    "threadId": "019f2c3d-4f5a-7e82-9a87-a4a73cca2375",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/04/rollout-2026-07-04T16-27-23-019f2c3d-4f5a-7e82-9a87-a4a73cca2375.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 68129,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 67456,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 68129,
+    "percentage": 26,
+    "model": "gpt-5.5"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "conv-1783300137652-hx9x6rg68",
+  "providerId": "codex",
+  "title": "写七月六号日记，任务为：1 RFIDC1G2看完 2 健身，练胸 3 帮曹力文设计5-6年级暑期学习...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783300137652,
+  "updatedAt": 1783323438385,
+  "lastResponseAt": 1783300282726,
+  "sessionId": "019f34f8-b856-7351-8adc-07a7a8660c39",
+  "providerState": {
+    "threadId": "019f34f8-b856-7351-8adc-07a7a8660c39",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/06/rollout-2026-07-06T09-09-03-019f34f8-b856-7351-8adc-07a7a8660c39.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "currentNote": "日记/2026-07-05.md",
+  "usage": {
+    "inputTokens": 11991,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 11136,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 11991,
+    "percentage": 5,
+    "model": "gpt-5.5"
+  }
+}

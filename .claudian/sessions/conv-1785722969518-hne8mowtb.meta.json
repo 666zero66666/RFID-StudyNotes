@@ -1,0 +1,25 @@
+{
+  "id": "conv-1785722969518-hne8mowtb",
+  "providerId": "codex",
+  "title": "将入门资料4中的学习笔记文件夹中的md笔记规范化，也就是符合笔记的模板风格，反向链接什么的。",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1785722969519,
+  "updatedAt": 1785723655470,
+  "lastResponseAt": 1785723540448,
+  "sessionId": "019fc562-1fc1-78f2-b5de-0d1ab79f0fb9",
+  "providerState": {
+    "threadId": "019fc562-1fc1-78f2-b5de-0d1ab79f0fb9",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/08/03/rollout-2026-08-03T10-09-30-019fc562-1fc1-78f2-b5de-0d1ab79f0fb9.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 67655,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 66944,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 67655,
+    "percentage": 26,
+    "model": "gpt-5.5"
+  }
+}

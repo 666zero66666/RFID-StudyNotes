@@ -1,0 +1,170 @@
+[
+  {
+    "item": [
+      "B",
+      "Chen-2023-Revisiting COTS Counting",
+      "Revisiting Cardinality Estimation in COTS RFID Systems",
+      "Xingyu Chen 等",
+      2023,
+      "ACM MobiCom",
+      "https://cs.nju.edu.cn/liujia/papers/mobicom23_counting.pdf",
+      "https://doi.org/10.1145/3570361.3613295",
+      "商用 Gen2 标签计数，ATD"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "B",
+      "Hou-2015-PLACE",
+      "PLACE: Physical Layer Cardinality Estimation for Large-Scale RFID Systems",
+      "Yuxiao Hou, Jiajue Ou, Yuanqing Zheng, Mo Li",
+      2015,
+      "IEEE INFOCOM",
+      "https://www4.comp.polyu.edu.hk/~csyqzheng/papers/PLACE-INFOCOM.pdf",
+      "https://repository.hkust.edu.hk/ir/Record/1783.1-131898",
+      "物理层标签数量估计"
+    ],
+    "status": "下载失败：curl: (28) SSL connection timeout"
+  },
+  {
+    "item": [
+      "B",
+      "Li-2017-BFCE",
+      "BFCE: A Constant-time Cardinality Estimator for Large-scale RFID Systems",
+      "B. Li 等",
+      2017,
+      "Computer Communications",
+      "https://tns.thss.tsinghua.edu.cn/sun/publications/2017.9.pdf",
+      "https://tns.thss.tsinghua.edu.cn/sun/publications/2017.9.pdf",
+      "基数估计与概率模型"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "B",
+      "Zhou-2013-Understanding RFID Counting",
+      "Understanding RFID Counting Protocols",
+      "Ziling Zhou, Haifeng Yu, Binbin Chen",
+      2013,
+      "会议论文；版本信息待核实",
+      "https://www.comp.nus.edu.sg/~yuhf/rfid-counting.pdf",
+      "https://www.comp.nus.edu.sg/~yuhf/rfid-counting.pdf",
+      "单区域、多区域计数与两阶段方法"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "B",
+      "Luo-2014-Missing Tags Energy Time",
+      "Missing-Tag Detection and Energy–Time Tradeoff in Large-Scale RFID Systems With Unreliable Channels",
+      "Wen Luo, Shigang Chen, Yan Qiao, Tao Li",
+      2014,
+      "IEEE ACM Transactions on Networking",
+      "https://www.cise.ufl.edu/~sgchen/Publications/LQC14.pdf",
+      "https://doi.org/10.1109/TNET.2013.2270444",
+      "缺失检测、信道错误与能量时间权衡；涉及有源标签"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "B",
+      "Zhang-2018-Missing Tags Presence Unknown",
+      "Missing-Tag Detection With Presence of Unknown Tags",
+      "Youlin Zhang, Shigang Chen, You Zhou, Olufemi Odegibile",
+      2018,
+      "会议版；具体会议信息待核实",
+      "https://www.cise.ufl.edu/~sgchen/Publications/ZCZb18.pdf",
+      "https://www.cise.ufl.edu/~sgchen/Publications/ZCZb18.pdf",
+      "未知标签下缺失检测；与 2020 同主题期刊工作应核对版本关系"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "C",
+      "Ma-2017-RFind",
+      "Minding the Billions: Ultra-wideband Localization for Deployed RFID Tags",
+      "Yunfei Ma, Nicholas Selby, Fadel Adib",
+      2017,
+      "ACM MobiCom",
+      "https://www.mit.edu/~fadel/papers/RFind-paper.pdf",
+      "https://doi.org/10.1145/3117811.3117833",
+      "宽带测距与无源标签定位"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "D",
+      "Wang-2020-CPIX",
+      "A Universal Method to Combat Multipaths for RFID Sensing",
+      "Ge Wang 等",
+      2020,
+      "IEEE INFOCOM",
+      "https://users.soe.ucsc.edu/~qian/papers/CPIX-INFOCOM2020.pdf",
+      "https://users.soe.ucsc.edu/~qian/papers/CPIX-INFOCOM2020.pdf",
+      "RFID 感知中的多径抑制"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "D",
+      "Wang-2025-TagLabel",
+      "TagLabel: RFID Based Orientation and Material Sensing for Automated Package Inspection",
+      "David Wang, Jiale Zhang, Pei Zhang",
+      2025,
+      "arXiv 预印本",
+      "https://arxiv.org/pdf/2512.07097",
+      "https://arxiv.org/abs/2512.07097",
+      "包装方向与材料感知；预印本"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "D",
+      "Muralter-2025-Rotation Sensing",
+      "Polarization-Diversity-Based Rotation Sensing Methodology Using COTS UHF RFID Tags",
+      "Florian Muralter, Fabian Muralter, Hugo Landaluce, Asier Perallos",
+      2025,
+      "arXiv 预印本",
+      "https://arxiv.org/pdf/2512.08069",
+      "https://arxiv.org/abs/2512.08069",
+      "极化分集与旋转感知；SDR 读写器；预印本"
+    ],
+    "status": "已下载"
+  },
+  {
+    "item": [
+      "F",
+      "Survey-2010-Low Cost RFID Authentication",
+      "A Survey on Low-cost RFID Authentication Protocols",
+      "作者待核对",
+      2010,
+      "arXiv 预印本",
+      "https://arxiv.org/pdf/1009.3626",
+      "https://arxiv.org/abs/1009.3626",
+      "低成本 RFID 认证综述；历史文献"
+    ],
+    "status": "下载失败：curl: (56) The requested URL returned error: 404"
+  },
+  {
+    "item": [
+      "F",
+      "Survey-2010-Hash Chain RFID Authentication",
+      "A Survey of RFID Authentication Protocols Based on Hash-Chain Method",
+      "作者待核对",
+      2010,
+      "arXiv 预印本",
+      "https://arxiv.org/pdf/1008.2452",
+      "https://arxiv.org/abs/1008.2452",
+      "哈希链认证综述；历史文献"
+    ],
+    "status": "已下载"
+  }
+]

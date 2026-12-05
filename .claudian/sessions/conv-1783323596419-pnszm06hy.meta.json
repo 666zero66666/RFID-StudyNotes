@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783323596419-pnszm06hy",
+  "providerId": "codex",
+  "title": "在模板文件夹下面新建一个单词模板，用来进行每日单词背诵。然后在快乐暑假文件夹下面的英语文件夹中，做一...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783323596419,
+  "updatedAt": 1783386714283,
+  "lastResponseAt": 1783331099345,
+  "sessionId": "019f365e-9ea9-7761-9ce8-56f5fbc24ce3",
+  "providerState": {
+    "threadId": "019f365e-9ea9-7761-9ce8-56f5fbc24ce3",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/06/rollout-2026-07-06T15-39-58-019f365e-9ea9-7761-9ce8-56f5fbc24ce3.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 18245,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4992,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 18245,
+    "percentage": 7,
+    "model": "gpt-5.5"
+  }
+}

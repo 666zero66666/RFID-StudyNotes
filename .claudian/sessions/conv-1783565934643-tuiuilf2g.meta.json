@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783565934643-tuiuilf2g",
+  "providerId": "codex",
+  "title": "我现在打算把笔记存在github仓库中，现在有git插件，帮我操作",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783565934644,
+  "updatedAt": 1783585111060,
+  "lastResponseAt": 1783581358505,
+  "sessionId": "019f44d0-664a-7ae0-8213-4e6ccb0c84a1",
+  "providerState": {
+    "threadId": "019f44d0-664a-7ae0-8213-4e6ccb0c84a1",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/09/rollout-2026-07-09T10-58-56-019f44d0-664a-7ae0-8213-4e6ccb0c84a1.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 89508,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4992,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 89508,
+    "percentage": 35,
+    "model": "gpt-5.5"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783512811371-pf9hu8dax",
+  "providerId": "codex",
+  "title": "结合pdf，把这一章的笔记整理一下，图片转化为md文档",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783512811372,
+  "updatedAt": 1783565894374,
+  "lastResponseAt": 1783565142893,
+  "sessionId": "019f41a5-d312-7bb1-86e3-43048f8cc843",
+  "providerState": {
+    "threadId": "019f41a5-d312-7bb1-86e3-43048f8cc843",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/08/rollout-2026-07-08T20-13-34-019f41a5-d312-7bb1-86e3-43048f8cc843.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 50330,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 4992,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 50330,
+    "percentage": 19,
+    "model": "gpt-5.5"
+  }
+}

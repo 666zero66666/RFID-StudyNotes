@@ -1,0 +1,25 @@
+{
+  "id": "conv-1783386688036-not4dy5k8",
+  "providerId": "codex",
+  "title": "为Fast RFID Grouping Protocols和Time-efficient Range...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1783386688036,
+  "updatedAt": 1783513132641,
+  "lastResponseAt": 1783509796512,
+  "sessionId": "019f3a21-68fb-7970-858f-79df24d8dca4",
+  "providerState": {
+    "threadId": "019f3a21-68fb-7970-858f-79df24d8dca4",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/07/rollout-2026-07-07T09-11-35-019f3a21-68fb-7970-858f-79df24d8dca4.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 80753,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 77696,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 80753,
+    "percentage": 31,
+    "model": "gpt-5.5"
+  }
+}

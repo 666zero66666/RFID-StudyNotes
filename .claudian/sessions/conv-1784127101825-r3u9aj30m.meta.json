@@ -1,0 +1,25 @@
+{
+  "id": "conv-1784127101825-r3u9aj30m",
+  "providerId": "codex",
+  "title": "为什么笔记无法同步到github了",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1784127101826,
+  "updatedAt": 1785722899720,
+  "lastResponseAt": 1784127295736,
+  "sessionId": "019f6643-273b-78a3-a7b0-d5384a2b544a",
+  "providerState": {
+    "threadId": "019f6643-273b-78a3-a7b0-d5384a2b544a",
+    "sessionFilePath": "/Users/thcao/.codex/sessions/2026/07/15/rollout-2026-07-15T22-51-44-019f6643-273b-78a3-a7b0-d5384a2b544a.jsonl",
+    "transcriptRootPath": "/Users/thcao/.codex/sessions"
+  },
+  "usage": {
+    "inputTokens": 12440,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 10624,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 12440,
+    "percentage": 5,
+    "model": "gpt-5.5"
+  }
+}

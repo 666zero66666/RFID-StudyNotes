@@ -1,0 +1,211 @@
+[
+  {
+    "item": [
+      "B",
+      "Liu-2014-Distributed RFID Query",
+      "Efficient Distributed Query Processing in Large RFID-enabled Supply Chains",
+      2014,
+      "IEEE INFOCOM",
+      "Jia Liu, Bin Xiao, Kai Bu, Lijun Chen",
+      "https://doi.org/10.1109/INFOCOM.2014.6847936",
+      "https://cs.nju.edu.cn/liujia/papers/infocom14_supply_chain.pdf",
+      "供应链分布式查询"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且人工核对首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2016-Efficient RFID Grouping",
+      "Efficient RFID Grouping Protocols",
+      2016,
+      "IEEE ACM Transactions on Networking",
+      "Jia Liu, Min Chen, Bin Xiao, Feng Zhu, Shigang Chen, Lijun Chen",
+      "https://doi.org/10.1109/TNET.2016.2514361",
+      "https://cs.nju.edu.cn/liujia/papers/Grouping_TNET16.pdf",
+      "分组，关联 2015 INFOCOM 会议论文，差异待精读"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且人工核对首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2016-Fast RFID Polling",
+      "Fast RFID Polling Protocols",
+      2016,
+      "IEEE ICPP",
+      "Jia Liu, Bin Xiao, Xuan Liu, Lijun Chen",
+      "https://doi.org/10.1109/ICPP.2016.42",
+      "https://ira.lib.polyu.edu.hk/bitstream/10397/105706/1/Xiao_Fast_Rfid_Polling.pdf",
+      "轮询与信息采集；作者存储版本"
+    ],
+    "status": "下载失败：curl: (28) SSL connection timeout"
+  },
+  {
+    "item": [
+      "D",
+      "Liu-2017-Tag Compass",
+      "Tag-Compass: Determining the Spatial Direction of an Object with Small Dimensions",
+      2017,
+      "IEEE INFOCOM",
+      "Jia Liu, Min Chen, Shigang Chen, Qingfeng Pan, Lijun Chen",
+      "https://doi.org/10.1109/INFOCOM.2017.8057159",
+      "https://cs.nju.edu.cn/liujia/papers/infocom17_tag_compass.pdf",
+      "标签方向与极化"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2019-RFID Write Throughput",
+      "On Improving Write Throughput in Commodity RFID Systems",
+      2019,
+      "IEEE INFOCOM",
+      "Jia Liu, Xingyu Chen, Xiulong Liu, Xiaocong Zhang, Xia Wang, Lijun Chen",
+      "https://doi.org/10.1109/INFOCOM.2019.8737609",
+      "https://cs.nju.edu.cn/liujia/papers/infocom19_RF_Write.pdf",
+      "商用 Gen2 写入吞吐"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "D",
+      "Liu-2019-TagSheet",
+      "TagSheet: Sleeping Posture Recognition with an Unobtrusive Passive Tag Matrix",
+      2019,
+      "IEEE INFOCOM",
+      "Jia Liu, Xingyu Chen, Shigang Chen, Xiulong Liu, Yanyan Wang, Lijun Chen",
+      "https://cs.nju.edu.cn/liujia/publication.htm",
+      "https://cs.nju.edu.cn/liujia/papers/infocom19_TagSheet.pdf",
+      "标签阵列与睡姿感知"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2019-Information Sampling",
+      "Efficient Information Sampling in Multi-Category RFID Systems",
+      2019,
+      "IEEE ACM Transactions on Networking",
+      "Jia Liu, Shigang Chen, Qingjun Xiao, Min Chen, Bin Xiao, Lijun Chen",
+      "https://doi.org/10.1109/TNET.2018.2883508",
+      "https://cs.nju.edu.cn/liujia/papers/tnet19_sampling.pdf",
+      "多类别信息采样"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且人工核对首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2019-Polling Information Collection",
+      "Efficient Polling-Based Information Collection in RFID Systems",
+      2019,
+      "IEEE ACM Transactions on Networking",
+      "Jia Liu, Bin Xiao, Xuan Liu, Kai Bu, Lijun Chen, Changhai Nie",
+      "https://cs.nju.edu.cn/liujia/publication.htm",
+      "https://cs.nju.edu.cn/liujia/papers/tnet19_polling.pdf",
+      "轮询信息采集；关联 2016 ICPP 论文，差异待核实"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Liu-2020-Retwork",
+      "Retwork: Exploring Reader Network with COTS RFID Systems",
+      2020,
+      "USENIX ATC",
+      "Jia Liu, Xingyu Chen, Shigang Chen, Wei Wang, Dong Jiang, Lijun Chen",
+      "https://www.usenix.org/conference/atc20/presentation/liu-jia",
+      "https://www.usenix.org/system/files/atc20-liu-jia_0.pdf",
+      "商用多读写器干扰关系"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "D",
+      "Chen-2021-Thermotag",
+      "Thermotag: Item-level Temperature Sensing with a Passive RFID Tag",
+      2021,
+      "ACM MobiSys",
+      "Xingyu Chen, Jia Liu, Fu Xiao, Shigang Chen, Lijun Chen",
+      "https://doi.org/10.1145/3458864.3467879",
+      "https://cs.nju.edu.cn/liujia/papers/mobisys21-themotag.pdf",
+      "无源温度感知"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Yu-2022-Encoding Range Detection",
+      "Encoding-based Range Detection in Commodity RFID Systems",
+      2022,
+      "IEEE INFOCOM",
+      "Xi Yu, Jia Liu, Shigeng Zhang, Xingyu Chen, Xu Zhang, Lijun Chen",
+      "https://cs.nju.edu.cn/liujia/publication.htm",
+      "https://cs.nju.edu.cn/liujia/papers/infocom22_range.pdf",
+      "商用范围存在性检测与编码"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "C",
+      "Zhang-2022-SAH RFID Localization",
+      "SAH: Fine-grained RFID Localization with Antenna Calibration",
+      2022,
+      "IEEE INFOCOM",
+      "Xu Zhang, Jia Liu, Xingyu Chen, Wenjie Li, Lijun Chen",
+      "https://cs.nju.edu.cn/liujia/publication.htm",
+      "https://cs.nju.edu.cn/liujia/papers/infocom22_SAH.pdf",
+      "天线相位中心标定与定位"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "C",
+      "Li-2024-RF Boundary",
+      "RF-Boundary: RFID-Based Virtual Boundary",
+      2024,
+      "IEEE INFOCOM",
+      "Xiaoyu Li, Jia Liu, Xuan Liu, Yanyan Wang, Shigeng Zhang, Baoliu Ye, Lijun Chen",
+      "https://doi.org/10.1109/INFOCOM52122.2024.10621297",
+      "https://cs.nju.edu.cn/liujia/papers/infocom24_RFBoundary.pdf",
+      "RFID 虚拟边界"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  },
+  {
+    "item": [
+      "B",
+      "Wang-2025-Multi Range Query",
+      "Multi-Range Query in Commodity RFID Systems",
+      2025,
+      "IEEE ACM IWQoS",
+      "Yanyan Wang, Jia Liu, Zhihao Qu, Shen-Huan Lyu, Bin Tang, Baoliu Ye",
+      "https://doi.org/10.1109/IWQoS65803.2025.11143251",
+      "https://lyushenhuan.github.io/papers/wang2025multi.pdf",
+      "商用多区间异常查询"
+    ],
+    "status": "下载成功",
+    "verify": "可解析且首页标题匹配"
+  }
+]

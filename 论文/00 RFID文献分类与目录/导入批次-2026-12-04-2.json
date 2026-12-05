@@ -1,0 +1,57 @@
+[
+  {
+    "cat": "A",
+    "slug": "Dai-2024-RFID Plus",
+    "title": "RFID+: Spatially Controllable Identification of UHF RFIDs via Controlled Magnetic Fields",
+    "year": "2024",
+    "venue": "NSDI",
+    "url": "https://www.usenix.org/system/files/nsdi24-dai.pdf",
+    "source": "https://www.usenix.org/conference/nsdi24/presentation/dai",
+    "topic": "磁场辅助空间选择性识别",
+    "status": "成功"
+  },
+  {
+    "cat": "D",
+    "slug": "Khan-2024-RFID Healthcare Review",
+    "title": "Passive and Battery-Free RFID-Based Wireless Healthcare and Medical Devices: A Review",
+    "year": "2024",
+    "venue": "IEEE JRFID",
+    "url": "https://pure.hw.ac.uk/ws/portalfiles/portal/141232839/Passive_and_Battery-Free_RFID-Based_Wireless_Healthcare_and_Medical_Devices_A_Review.pdf",
+    "source": "https://doi.org/10.1109/JRFID.2024.3451230",
+    "topic": "医疗感知综述；作者接收稿",
+    "status": "成功"
+  },
+  {
+    "cat": "D",
+    "slug": "Review-2021-Batteryless RFID Sensors",
+    "title": "A Survey on Battery-Less RFID-Based Wireless Sensors",
+    "year": "2021",
+    "venue": "Micromachines",
+    "url": "https://www.mdpi.com/2072-666X/12/7/819/pdf",
+    "source": "https://www.mdpi.com/2072-666X/12/7/819",
+    "topic": "无电池 RFID 传感器综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "D",
+    "slug": "Review-2021-RFID Sensors",
+    "title": "A Review of RFID Sensors, the New Frontier of Internet of Things",
+    "year": "2021",
+    "venue": "Sensors",
+    "url": "https://www.mdpi.com/1424-8220/21/9/3138/pdf",
+    "source": "https://www.mdpi.com/1424-8220/21/9/3138",
+    "topic": "RFID 传感器综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  },
+  {
+    "cat": "E",
+    "slug": "Review-2024-On Metal RFID",
+    "title": "RFID Tags for On-Metal Applications: A Brief Survey",
+    "year": "2024",
+    "venue": "Technologies",
+    "url": "https://www.mdpi.com/2227-7080/12/5/58/pdf",
+    "source": "https://www.mdpi.com/2227-7080/12/5/58",
+    "topic": "金属表面标签综述",
+    "status": "失败: curl: (56) The requested URL returned error: 403"
+  }
+]
