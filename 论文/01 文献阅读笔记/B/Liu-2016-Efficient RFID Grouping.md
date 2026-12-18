@@ -1,7 +1,7 @@
 ---
 type: paper-note
 created: 2026-12-04
-status: 未读
+status: 已泛读
 category: B
 year: 2016
 author_focus: 刘佳
@@ -10,6 +10,9 @@ tags:
   - RFID
   - 刘佳
 ---
+> [!info] 个人阅读状态
+> 用户确认已阅读 / 学习，暂记为 **已泛读**；本条状态不表示已完成精读、独立推导或实验复现。下方原文核查说明仍仅描述笔记内容的核实程度。
+
 # Efficient RFID Grouping Protocols
 
 > [!note] 文献入口
@@ -46,6 +49,8 @@ tags:
 - [ ] 核对会议与期刊版本、硬件约束和结果。
 
 ## 相关笔记
+
+- [[RFID/入门资料2/论文阅读笔记/Fast RFID Grouping Protocols#2015 与 2016 RFID 分组论文对照讲解|2015 与 2016 RFID 分组论文对照讲解]]
 
 - [[论文/00 RFID文献分类与目录/00 文献总目录#刘佳老师阅读路线|刘佳老师 RFID 论文专题目录]]
 - [[论文/00 RFID文献分类与目录/00 文献总目录|RFID 文献总目录]]

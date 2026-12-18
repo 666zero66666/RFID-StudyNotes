@@ -8,6 +8,9 @@ tags:
   - paper
   - RFID
 ---
+> [!info] 个人阅读状态
+> 用户确认已阅读 / 学习，暂记为 **已泛读**；本条状态不表示已完成精读、独立推导或实验复现。下方原文核查说明仍仅描述笔记内容的核实程度。
+
 # Revisiting Cardinality Estimation in COTS RFID Systems
 
 > [!note] 待精读

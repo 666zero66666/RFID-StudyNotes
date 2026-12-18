@@ -1,7 +1,7 @@
 ---
 type: paper-note
 created: 2026-12-04
-status: 未读
+status: 已泛读
 category: B
 year: 2016
 author_focus: 刘佳

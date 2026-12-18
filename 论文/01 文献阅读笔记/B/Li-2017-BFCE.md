@@ -1,13 +1,16 @@
 ---
 type: paper-note
 created: 2026-12-04
-status: 未读
+status: 已泛读
 category: B
 year: 2017
 tags:
   - paper
   - RFID
 ---
+> [!info] 个人阅读状态
+> 用户确认已阅读 / 学习，暂记为 **已泛读**；本条状态不表示已完成精读、独立推导或实验复现。下方原文核查说明仍仅描述笔记内容的核实程度。
+
 # BFCE: A Constant-time Cardinality Estimator for Large-scale RFID Systems
 
 > [!note] 待精读
